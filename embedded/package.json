@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@coras-io/embed": "^0.15.2"
+    "@coras-io/embed": "^0.15.3"
   },
   "devDependencies": {
     "typescript": "6.0.3",
